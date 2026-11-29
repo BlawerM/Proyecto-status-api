@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon server.js",
-    "start": "yarn node server.js"
+    "start": "yarn node server.js ssr"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
