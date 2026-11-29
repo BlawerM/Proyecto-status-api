@@ -7,7 +7,7 @@ const app = express();
 
 app.use(cors({
   origin: ['https://proyecto-status.vercel.app'],
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH',]
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE']
 }))
 
 app.use(express.json());
