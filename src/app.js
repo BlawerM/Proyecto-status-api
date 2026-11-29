@@ -4,6 +4,11 @@ import { logger } from './middlewares/logger.js'
  
 const app = express();
 
+app.use(cors({
+  origin: ['https://proyecto-status.vercel.app/'],
+  methods: ['GET', 'POST', 'PUT', 'DELETE'],
+}))
+
 app.use(express.json());
 app.use(logger)
 
