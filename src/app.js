@@ -1,6 +1,7 @@
 import express from 'express'
 import tasksRouter from './routes/tasks.routes.js'
 import { logger } from './middlewares/logger.js'
+import cors from 'cors';
  
 const app = express();
 
